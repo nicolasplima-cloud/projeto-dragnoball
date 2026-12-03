@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Busca de Personagens - Dragon Ball</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <main class="cartao-formulario">
+        <h2>Consulta Dragon Ball</h2>
+        <p class="instrucao">Digite o nome do personagem e clique em "Buscar" (Ex: Goku, Vegeta).</p>
+
+        <form id="formulario-personagem">
+            <!-- Linha de Busca -->
+            <label for="campo-nome">Nome do Personagem</label>
+            <div class="linha-busca">
+                <input type="text" id="campo-nome" placeholder="Ex: Goku, Vegeta, Piccolo..." required>
+                <button type="submit" id="botao-buscar">Buscar</button>
+            </div>
+            <span id="mensagem-status" class="mensagem"></span>
+
+            <!-- Exibição da Imagem -->
+            <div style="text-align: center; margin: 15px 0;">
+                <img id="imagem-personagem" src="" alt="Imagem do Personagem" style="max-height: 220px; display: none; margin: 0 auto;">
+            </div>
+
+            <!-- Campos Preenchidos via API -->
+            <div class="linha-dupla">
+                <div>
+                    <label for="campo-genero">Gênero (Gender)</label>
+                    <input type="text" id="campo-genero" placeholder="Aguardando busca..." readonly>
+                </div>
+                <div>
+                    <label for="campo-raca">Raça (Race)</label>
+                    <input type="text" id="campo-raca" placeholder="Aguardando busca..." readonly>
+                </div>
+            </div>
+
+            <div class="linha-dupla">
+                <div>
+                    <label for="campo-ki">KI Base</label>
+                    <input type="text" id="campo-ki" placeholder="Aguardando busca..." readonly>
+                </div>
+                <div>
+                    <label for="campo-maxki">MAX KI</label>
+                    <input type="text" id="campo-maxki" placeholder="Aguardando busca..." readonly>
+                </div>
+            </div>
+
+            <label for="campo-afiliacao">Afiliação (Affiliation)</label>
+            <input type="text" id="campo-afiliacao" placeholder="Aguardando busca..." readonly>
+        </form>
+    </main>
+</body>
+
+</html>
